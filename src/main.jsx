@@ -74,6 +74,8 @@ const projects = [
       "Designed modules for attendance, subjects, timetable, and internal assessments.",
     ],
     stack: ["React.js", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Fastify", "Prisma", "PostgreSQL"],
+    repoUrl: "https://github.com/saransakthi-dev/periyar-attendance-erp-file",
+    linkLabel: "View on GitHub",
   },
   {
     number: "02",
@@ -84,6 +86,8 @@ const projects = [
       "Added price prediction, price-history tracking, authentication, and wishlist features.",
     ],
     stack: ["React.js", "Flask", "Python", "SQLite", "BeautifulSoup", "Requests", "Scikit-learn", "Chart.js"],
+    repoUrl: "https://github.com/saransakthi-dev/price-comparison-web-scraper",
+    linkLabel: "View on GitHub",
   },
   {
     number: "03",
@@ -631,8 +635,8 @@ function App() {
                   <div className="project-stack">
                     {project.stack.map((tech) => <span key={tech}>{tech}</span>)}
                   </div>
-                  <a className="project-link" href={github} target="_blank" rel="noreferrer">
-                    View GitHub profile <ArrowUpRight size={15} />
+                  <a className="project-link" href={project.repoUrl || github} target="_blank" rel="noreferrer">
+                    {project.linkLabel || "View GitHub profile"} <ArrowUpRight size={15} />
                   </a>
                 </div>
               </motion.article>
